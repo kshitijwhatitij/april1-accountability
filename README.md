@@ -7,11 +7,12 @@
 
 | Goal | Completed | Progress |
 |---|---:|---:|
-| DSA | 0 / 118 | **0.0%** |
-| High School English Grammar and Composition | 0 / 151 | **0.0%** |
+| DSA | 1 / 118 | **0.8%** |
+| Grammar and composition | 1 / 151 | **0.7%** |
 | Mathematics Practice | 0 / 392 | **0.0%** |
 
 ## Qualifying Daily Logs (0-Task Days Are Never Pushed)
 
 | Date | Tasks | Brain Index | Sleep | Walk | Water | Screen Time | Log |
 |---|---:|---:|---:|---:|---:|---:|---|
+| `2026-12-14` | 2 | 9/100 | 0.0h | 0 | 0.9L | 3h 25m | [Report](logs/2026-12-14.md) |
