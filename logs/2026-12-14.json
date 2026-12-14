@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
   "daysToApr1": 108,
-  "brainHealthScore": 9,
-  "apr1TrajectoryPct": 3.5,
+  "brainHealthScore": 10,
+  "apr1TrajectoryPct": 3.7,
   "verdict": "FAR FROM 100D YOU",
   "tasksCompleted": [
     {
@@ -47,38 +47,38 @@
     "sleepMet": false,
     "walkSteps": 0,
     "walkMet": false,
-    "waterMl": 900,
-    "waterLiters": 0.9,
+    "waterMl": 2900,
+    "waterLiters": 2.9,
     "waterMet": false
   },
   "computerActivity": {
-    "totalSeconds": 12314,
-    "totalFormatted": "3h 25m",
+    "totalSeconds": 21222,
+    "totalFormatted": "5h 53m",
     "categories": [
       {
         "category": "Coding & IDE",
-        "seconds": 5574,
-        "formatted": "1h 32m"
+        "seconds": 9048,
+        "formatted": "2h 30m"
       },
       {
         "category": "Work/College Browser",
-        "seconds": 3662,
-        "formatted": "1h 01m"
+        "seconds": 5867,
+        "formatted": "1h 37m"
       },
       {
         "category": "Personal Browser",
-        "seconds": 1758,
-        "formatted": "29m"
-      },
-      {
-        "category": "Obsidian Study",
-        "seconds": 1067,
-        "formatted": "17m"
+        "seconds": 4031,
+        "formatted": "1h 07m"
       },
       {
         "category": "Other Apps",
-        "seconds": 253,
-        "formatted": "4m"
+        "seconds": 1198,
+        "formatted": "19m"
+      },
+      {
+        "category": "Obsidian Study",
+        "seconds": 1077,
+        "formatted": "17m"
       }
     ]
   },

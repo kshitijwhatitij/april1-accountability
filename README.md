@@ -15,4 +15,4 @@
 
 | Date | Tasks | Brain Index | Sleep | Walk | Water | Screen Time | Log |
 |---|---:|---:|---:|---:|---:|---:|---|
-| `2026-12-14` | 2 | 9/100 | 0.0h | 0 | 0.9L | 3h 25m | [Report](logs/2026-12-14.md) |
+| `2026-12-14` | 2 | 10/100 | 0.0h | 0 | 2.9L | 5h 53m | [Report](logs/2026-12-14.md) |
