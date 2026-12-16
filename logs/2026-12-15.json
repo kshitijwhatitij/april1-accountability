@@ -1,8 +1,8 @@
 {
   "date": "2026-12-15",
   "daysToApr1": 107,
-  "brainHealthScore": 6,
-  "apr1TrajectoryPct": 4.1,
+  "brainHealthScore": 2,
+  "apr1TrajectoryPct": 3.1,
   "verdict": "FAR FROM 100D YOU",
   "tasksCompleted": [
     {
@@ -65,9 +65,9 @@
     ]
   },
   "obsidianProof": {
-    "notesUpdated": 2,
-    "wordsWritten": 1892,
-    "contentProofSha256Prefix": "4ff177fcff3fae08",
+    "notesUpdated": 1,
+    "wordsWritten": 1035,
+    "contentProofSha256Prefix": "573aa481da34b6a4",
     "rawNotesVisibility": "private-repo-only"
   }
 }
