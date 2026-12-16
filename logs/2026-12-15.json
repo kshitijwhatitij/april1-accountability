@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "daysToApr1": 107,
+  "brainHealthScore": 6,
+  "apr1TrajectoryPct": 4.1,
+  "verdict": "FAR FROM 100D YOU",
+  "tasksCompleted": [
+    {
+      "id": "dsa_d_1797137792098_3",
+      "kind": "goal",
+      "subject": "DSA",
+      "section": "December 2026",
+      "title": "06 Dec 2026 (Sun) \u2014 Lecture 2",
+      "time": "12:23:18"
+    }
+  ],
+  "goalProgress": [
+    {
+      "title": "DSA",
+      "done": 2,
+      "total": 118,
+      "pct": 1.7
+    },
+    {
+      "title": "Grammar and composition",
+      "done": 1,
+      "total": 151,
+      "pct": 0.7
+    },
+    {
+      "title": "Mathematics Practice",
+      "done": 0,
+      "total": 392,
+      "pct": 0.0
+    }
+  ],
+  "streaks": {
+    "sleepHours": 0.0,
+    "sleepMet": false,
+    "walkSteps": 0,
+    "walkMet": false,
+    "waterMl": 0,
+    "waterLiters": 0.0,
+    "waterMet": false
+  },
+  "computerActivity": {
+    "totalSeconds": 6830,
+    "totalFormatted": "1h 53m",
+    "categories": [
+      {
+        "category": "Work/College Browser",
+        "seconds": 4971,
+        "formatted": "1h 22m"
+      },
+      {
+        "category": "Personal Browser",
+        "seconds": 1147,
+        "formatted": "19m"
+      },
+      {
+        "category": "Obsidian Study",
+        "seconds": 700,
+        "formatted": "11m"
+      }
+    ]
+  },
+  "obsidianProof": {
+    "notesUpdated": 2,
+    "wordsWritten": 1892,
+    "contentProofSha256Prefix": "4ff177fcff3fae08",
+    "rawNotesVisibility": "private-repo-only"
+  }
+}
